@@ -1,0 +1,42 @@
+{
+    "name": "Python Interview Practice Environment",
+    "image": "mcr.microsoft.com/devcontainers/python:0-3.11-bullseye",
+    
+    "features": {
+        "ghcr.io/devcontainers-contrib/features/coverage-py:2": {},
+        "ghcr.io/devcontainers/features/github-cli:1": {}
+    },
+    
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "ms-python.python",
+                "ms-python.vscode-pylance",
+                "ms-python.debugpy",
+                "ms-toolsai.jupyter",
+                "ms-azuretools.vscode-docker",
+                "GitHub.copilot",
+                "esbenp.prettier-vscode",
+                "ms-python.black-formatter",
+                "littlefoxteam.vscode-python-test-adapter"
+            ],
+            "settings": {
+                "python.defaultInterpreterPath": "/usr/local/bin/python",
+                "python.testing.pytestEnabled": true,
+                "python.testing.unittestEnabled": false,
+                "python.testing.pytestArgs": [
+                    "tests"
+                ],
+                "editor.formatOnSave": true,
+                "python.formatting.provider": "black",
+                "editor.fontSize": 14
+            }
+        }
+    },
+    
+    "postCreateCommand": "pip install -r requirements.txt && pip install -r requirements-dev.txt",
+    
+    "forwardPorts": [8000, 5000, 5432],
+    
+    "remoteUser": "vscode"
+}

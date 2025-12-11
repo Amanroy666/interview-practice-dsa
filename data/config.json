@@ -1,0 +1,24 @@
+{
+    "database": {
+        "host": "localhost",
+        "port": 5432,
+        "name": "interview_db",
+        "user": "test_user",
+        "password": "test_password"
+    },
+    "api": {
+        "base_url": "https://api.example.com",
+        "api_key": "test_api_key_12345",
+        "timeout": 30
+    },
+    "processing": {
+        "batch_size": 100,
+        "retry_attempts": 3,
+        "log_level": "INFO"
+    },
+    "thresholds": {
+        "high_value_transaction": 1000,
+        "suspicious_amount": 5000,
+        "daily_limit": 10000
+    }
+}

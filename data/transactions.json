@@ -1,0 +1,19 @@
+{
+    "transactions": [
+        {"id": "TXN001", "user_id": "U001", "amount": 150.50, "category": "FOOD", "timestamp": "2024-01-15T10:30:00Z", "status": "completed"},
+        {"id": "TXN002", "user_id": "U002", "amount": 2500.00, "category": "ELECTRONICS", "timestamp": "2024-01-15T11:45:00Z", "status": "completed"},
+        {"id": "TXN003", "user_id": "U001", "amount": 75.25, "category": "FOOD", "timestamp": "2024-01-15T12:00:00Z", "status": "pending"},
+        {"id": "TXN004", "user_id": "U003", "amount": 500.00, "category": "CLOTHING", "timestamp": "2024-01-15T14:30:00Z", "status": "completed"},
+        {"id": "TXN005", "user_id": "U002", "amount": -50.00, "category": "REFUND", "timestamp": "2024-01-15T15:00:00Z", "status": "completed"},
+        {"id": "TXN006", "user_id": "U001", "amount": 1200.00, "category": "ELECTRONICS", "timestamp": "2024-01-16T09:00:00Z", "status": "completed"},
+        {"id": "TXN007", "user_id": "U004", "amount": 85.00, "category": "FOOD", "timestamp": "2024-01-16T10:30:00Z", "status": "failed"},
+        {"id": "TXN008", "user_id": "U003", "amount": 320.50, "category": "CLOTHING", "timestamp": "2024-01-16T11:00:00Z", "status": "completed"},
+        {"id": "TXN009", "user_id": "U002", "amount": 999.99, "category": "ELECTRONICS", "timestamp": "2024-01-16T13:45:00Z", "status": "completed"},
+        {"id": "TXN010", "user_id": "U001", "amount": 45.00, "category": "FOOD", "timestamp": "2024-01-16T14:00:00Z", "status": "completed"}
+    ],
+    "metadata": {
+        "source": "payment_gateway",
+        "version": "1.0",
+        "export_date": "2024-01-17"
+    }
+}

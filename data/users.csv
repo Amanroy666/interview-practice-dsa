@@ -1,0 +1,6 @@
+user_id,name,email,registration_date,tier,country
+U001,John Smith,john.smith@email.com,2023-01-15,gold,USA
+U002,Jane Doe,jane.doe@email.com,2023-03-20,platinum,UK
+U003,Bob Wilson,bob.wilson@email.com,2023-06-10,silver,Canada
+U004,Alice Brown,alice.brown@email.com,2023-09-05,bronze,USA
+U005,Charlie Davis,charlie.davis@email.com,2024-01-01,bronze,Australia
